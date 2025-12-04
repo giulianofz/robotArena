@@ -17,7 +17,7 @@ public class Robot {
     public void atacar(Robot objetivo) {
         int dano = objetivo.defensa - this.ataque; //error
         objetivo.energia += Math.abs(dano); //ERROR: Cura al objetivo
-        System.out.println(nombre + "ataca a " + objetivo.nombre + "(-" + dano + " energia)");
+        System.out.println(nombre + " cura por error a " + objetivo.getNombre());
     }
 
     public boolean estaVivo() {
